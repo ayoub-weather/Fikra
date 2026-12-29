@@ -1,0 +1,12 @@
+{
+  "name": "AI Media Assistant",
+  "image": "https://microsoft.com",
+  "postCreateCommand": "pip install -r requirements.txt",
+  "forwardPorts":,
+  "portsAttributes": {
+    "7860": {
+      "label": "Gradio App",
+      "onAutoForward": "openBrowser"
+    }
+  }
+}
